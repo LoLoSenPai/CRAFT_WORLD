@@ -1,0 +1,173 @@
+{
+  "frames": {
+    "clay_0": {
+      "frame": {
+        "x": 6,
+        "y": 74,
+        "w": 69,
+        "h": 76
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 69,
+        "h": 76
+      },
+      "sourceSize": {
+        "w": 69,
+        "h": 76
+      }
+    },
+    "clay_1": {
+      "frame": {
+        "x": 6,
+        "y": 162,
+        "w": 69,
+        "h": 76
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 69,
+        "h": 76
+      },
+      "sourceSize": {
+        "w": 69,
+        "h": 76
+      }
+    },
+    "clay_2": {
+      "frame": {
+        "x": 6,
+        "y": 250,
+        "w": 69,
+        "h": 76
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 69,
+        "h": 76
+      },
+      "sourceSize": {
+        "w": 69,
+        "h": 76
+      }
+    },
+    "clay_3": {
+      "frame": {
+        "x": 87,
+        "y": 258,
+        "w": 69,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 69,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 69,
+        "h": 72
+      }
+    },
+    "clay_4": {
+      "frame": {
+        "x": 6,
+        "y": 338,
+        "w": 69,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 69,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 69,
+        "h": 78
+      }
+    },
+    "clay_5": {
+      "frame": {
+        "x": 87,
+        "y": 342,
+        "w": 69,
+        "h": 76
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 69,
+        "h": 76
+      },
+      "sourceSize": {
+        "w": 69,
+        "h": 76
+      }
+    },
+    "clay_6": {
+      "frame": {
+        "x": 6,
+        "y": 428,
+        "w": 69,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 69,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 69,
+        "h": 78
+      }
+    },
+    "clay_7": {
+      "frame": {
+        "x": 87,
+        "y": 430,
+        "w": 69,
+        "h": 76
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 69,
+        "h": 76
+      },
+      "sourceSize": {
+        "w": 69,
+        "h": 76
+      }
+    }
+  },
+  "meta": {
+    "image": "Clay.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 256,
+      "h": 512
+    },
+    "scale": "1"
+  }
+}

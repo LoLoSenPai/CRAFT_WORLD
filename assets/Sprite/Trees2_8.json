@@ -1,0 +1,387 @@
+{
+	"m_AtlasRD": {
+		"m_AlphaTexture": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 0 },
+		"m_AtlasRectOffset": {
+			"m_X": 0,
+			"m_Y": 0
+		},
+		"m_Bindpose": [],
+		"m_DownscaleMultiplier": 0,
+		"m_IndexBuffer": "",
+		"m_SecondaryTextures": [],
+		"m_SettingsRaw": 0,
+		"m_SubMeshes": [],
+		"m_Texture": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 0 },
+		"m_TextureRect": {
+			"m_Height": 0,
+			"m_Width": 0,
+			"m_X": 0,
+			"m_Y": 0
+		},
+		"m_TextureRectOffset": {
+			"m_X": 0,
+			"m_Y": 0
+		},
+		"m_UvTransform": {
+			"m_W": 0,
+			"m_X": 0,
+			"m_Y": 0,
+			"m_Z": 0
+		},
+		"m_VertexData": {
+			"m_Channels": [],
+			"m_Data": "",
+			"m_VertexCount": 0
+		}
+	},
+	"m_AtlasTags": [],
+	"m_Bones": [],
+	"m_Border": {
+		"m_W": 0,
+		"m_X": 0,
+		"m_Y": 0,
+		"m_Z": 0
+	},
+	"m_CorrespondingSourceObject": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 0 },
+	"m_Extrude": 1,
+	"m_HideFlags": 0,
+	"m_IsPolygon": false,
+	"m_Name": "Trees2_8",
+	"m_Offset": {
+		"m_X": 8.309775,
+		"m_Y": -41.72385
+	},
+	"m_PackingTag": "",
+	"m_PhysicsShape": [
+		[
+			{
+				"m_X": -0.016100159,
+				"m_Y": -0.30476195
+			},
+			{
+				"m_X": 0.12389984,
+				"m_Y": -0.24476196
+			},
+			{
+				"m_X": 0.26389983,
+				"m_Y": -0.12476196
+			},
+			{
+				"m_X": 0.54389983,
+				"m_Y": -0.24476196
+			},
+			{
+				"m_X": 0.6438998,
+				"m_Y": -0.06476196
+			},
+			{
+				"m_X": 0.6438998,
+				"m_Y": 0.23523803
+			},
+			{
+				"m_X": 0.5638998,
+				"m_Y": 0.65523803
+			},
+			{
+				"m_X": 0.72389984,
+				"m_Y": 0.51523805
+			},
+			{
+				"m_X": 0.8238998,
+				"m_Y": 0.51523805
+			},
+			{
+				"m_X": 0.90389985,
+				"m_Y": 0.675238
+			},
+			{
+				"m_X": 0.90389985,
+				"m_Y": 1.195238
+			},
+			{
+				"m_X": 0.72389984,
+				"m_Y": 1.595238
+			},
+			{
+				"m_X": 0.66389984,
+				"m_Y": 1.875238
+			},
+			{
+				"m_X": 0.42389983,
+				"m_Y": 1.975238
+			},
+			{
+				"m_X": 0.34389985,
+				"m_Y": 1.975238
+			},
+			{
+				"m_X": 0.22389984,
+				"m_Y": 1.815238
+			},
+			{
+				"m_X": 0.04389984,
+				"m_Y": 1.975238
+			},
+			{
+				"m_X": -0.23610015,
+				"m_Y": 1.975238
+			},
+			{
+				"m_X": -0.31610015,
+				"m_Y": 1.795238
+			},
+			{
+				"m_X": -0.5761002,
+				"m_Y": 1.755238
+			},
+			{
+				"m_X": -0.8161001,
+				"m_Y": 1.755238
+			},
+			{
+				"m_X": -0.89610016,
+				"m_Y": 1.815238
+			},
+			{
+				"m_X": -1.1161002,
+				"m_Y": 1.795238
+			},
+			{
+				"m_X": -1.2361001,
+				"m_Y": 1.635238
+			},
+			{
+				"m_X": -1.2361001,
+				"m_Y": 1.595238
+			},
+			{
+				"m_X": -0.9961001,
+				"m_Y": 1.495238
+			},
+			{
+				"m_X": -1.1561002,
+				"m_Y": 1.515238
+			},
+			{
+				"m_X": -1.2361001,
+				"m_Y": 1.335238
+			},
+			{
+				"m_X": -1.2361001,
+				"m_Y": 0.33523804
+			},
+			{
+				"m_X": -1.1361002,
+				"m_Y": 0.25523803
+			},
+			{
+				"m_X": -1.0761001,
+				"m_Y": -0.0047619627
+			},
+			{
+				"m_X": -0.85610014,
+				"m_Y": -0.20476195
+			},
+			{
+				"m_X": -0.71610016,
+				"m_Y": -0.30476195
+			},
+			{
+				"m_X": -0.35610014,
+				"m_Y": -0.30476195
+			},
+			{
+				"m_X": -0.27610016,
+				"m_Y": -0.14476196
+			},
+			{
+				"m_X": -0.27610016,
+				"m_Y": -0.30476195
+			}
+		],
+		[
+			{
+				"m_X": 0.48389983,
+				"m_Y": 1.735238
+			},
+			{
+				"m_X": 0.5038998,
+				"m_Y": 1.715238
+			},
+			{
+				"m_X": 0.46389982,
+				"m_Y": 1.735238
+			},
+			{
+				"m_X": 0.46389982,
+				"m_Y": 1.715238
+			}
+		]
+	],
+	"m_Pivot": {
+		"m_X": 0.57770723,
+		"m_Y": 0.13375679
+	},
+	"m_PixelsToUnits": 50,
+	"m_PrefabAsset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 0 },
+	"m_PrefabInstance": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 0 },
+	"m_RD": {
+		"m_AlphaTexture": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 0 },
+		"m_AtlasRectOffset": {
+			"m_X": 347.805,
+			"m_Y": -304.7619
+		},
+		"m_Bindpose": [],
+		"m_DownscaleMultiplier": 1,
+		"m_IndexBuffer": "CAAFAAYABwAIAAEABgABAAgAAwABAAYACgAJAAcABQAHAAkAAAAFAAkACAAHAAUABAAFAAAABgAFAAQAAwAEAAAAAQADAAAAAgABAAAA",
+		"m_SecondaryTextures": [],
+		"m_SettingsRaw": 67,
+		"m_SubMeshes": [
+			{
+				"m_BaseVertex": 0,
+				"m_FirstByte": 0,
+				"m_FirstVertex": 0,
+				"m_IndexCount": 39,
+				"m_LocalAABB": {
+					"m_Center": {
+						"m_X": 0,
+						"m_Y": 0,
+						"m_Z": 0
+					},
+					"m_Extent": {
+						"m_X": 0,
+						"m_Y": 0,
+						"m_Z": 0
+					}
+				},
+				"m_Topology": 0,
+				"m_VertexCount": 11
+			}
+		],
+		"m_Texture": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1944842825433640549 },
+		"m_TextureRect": {
+			"m_Height": 113.92388,
+			"m_Width": 106.936966,
+			"m_X": 350.02676,
+			"m_Y": 0
+		},
+		"m_TextureRectOffset": {
+			"m_X": 0,
+			"m_Y": 0
+		},
+		"m_UvTransform": {
+			"m_W": 15.238098,
+			"m_X": 50,
+			"m_Y": 411.805,
+			"m_Z": 50
+		},
+		"m_VertexData": {
+			"m_Channels": [
+				{
+					"m_Dimension": 3,
+					"m_Format": 0,
+					"m_Offset": 0,
+					"m_Stream": 0
+				},
+				{
+					"m_Dimension": 0,
+					"m_Format": 0,
+					"m_Offset": 0,
+					"m_Stream": 0
+				},
+				{
+					"m_Dimension": 0,
+					"m_Format": 0,
+					"m_Offset": 0,
+					"m_Stream": 0
+				},
+				{
+					"m_Dimension": 0,
+					"m_Format": 0,
+					"m_Offset": 0,
+					"m_Stream": 0
+				},
+				{
+					"m_Dimension": 2,
+					"m_Format": 0,
+					"m_Offset": 0,
+					"m_Stream": 1
+				},
+				{
+					"m_Dimension": 0,
+					"m_Format": 0,
+					"m_Offset": 0,
+					"m_Stream": 0
+				},
+				{
+					"m_Dimension": 0,
+					"m_Format": 0,
+					"m_Offset": 0,
+					"m_Stream": 0
+				},
+				{
+					"m_Dimension": 0,
+					"m_Format": 0,
+					"m_Offset": 0,
+					"m_Stream": 0
+				},
+				{
+					"m_Dimension": 0,
+					"m_Format": 0,
+					"m_Offset": 0,
+					"m_Stream": 0
+				},
+				{
+					"m_Dimension": 0,
+					"m_Format": 0,
+					"m_Offset": 0,
+					"m_Stream": 0
+				},
+				{
+					"m_Dimension": 0,
+					"m_Format": 0,
+					"m_Offset": 0,
+					"m_Stream": 0
+				},
+				{
+					"m_Dimension": 0,
+					"m_Format": 0,
+					"m_Offset": 0,
+					"m_Stream": 0
+				},
+				{
+					"m_Dimension": 0,
+					"m_Format": 0,
+					"m_Offset": 0,
+					"m_Stream": 0
+				},
+				{
+					"m_Dimension": 0,
+					"m_Format": 0,
+					"m_Offset": 0,
+					"m_Stream": 0
+				}
+			],
+			"m_Data": "+2VnP5rU/D8AAAAAqa1IP8MJnL4AAAAA+2VnP3GN1r0AAAAAlP8AP+yM2z8AAAAAuMH3Pkgc3j8AAAAASITtPkgc3j8AAAAAuMH3Pkgc3j8AAAAAX9yOv8MJnL4AAAAASITtPuyM2z8AAAAAiDiev5rU/D8AAAAAiDievwAoZr4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+			"m_VertexCount": 11
+		}
+	},
+	"m_Rect": {
+		"m_Height": 113.92388,
+		"m_Width": 106.936966,
+		"m_X": 350.02676,
+		"m_Y": 0
+	},
+	"m_RenderDataKey": {
+		"Key": {
+			"m_Data_0_": 3587207669,
+			"m_Data_1_": 4098767810,
+			"m_Data_2_": 2073464996,
+			"m_Data_3_": 3849692006
+		},
+		"Value": 264617056
+	},
+	"m_ScriptableObjects": [],
+	"m_SpriteAtlas": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 0 },
+	"m_SpriteID": ""
+}

@@ -1,0 +1,2365 @@
+{
+	"m_AssetBundleName": "ebb0eba6688e6cb31d0c3039c5cbb0c7.bundle",
+	"m_Container": {
+		"Assets/Scenes/Game/Craft/Animations/ResourceAnimation.controller": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7824888938977670408 },
+			"m_PreloadIndex": 207,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Craft/Animations/ResourceFlashing.anim": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -3253151085964017604 },
+			"m_PreloadIndex": 389,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Craft/Animations/ShineRotation.anim": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -3104400830003299605 },
+			"m_PreloadIndex": 479,
+			"m_PreloadSize": 1
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Animations/ButtonFadeIn.anim": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5731617794555392038 },
+			"m_PreloadIndex": 453,
+			"m_PreloadSize": 1
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Animations/UpgradeAnimation.anim": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1740274975399086041 },
+			"m_PreloadIndex": 344,
+			"m_PreloadSize": 1
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Animations/UpgradeAnimationController.controller": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -9197274996856422030 },
+			"m_PreloadIndex": 42,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Environment/Materials/BuildingMaterial_Lit_2D.mat": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 5583492344118299486 },
+			"m_PreloadIndex": 611,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Acid.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 4289423165004054574 },
+			"m_PreloadIndex": 594,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Acid.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 7245771704496816174 },
+			"m_PreloadIndex": 594,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Acid.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 354052179553812526 },
+			"m_PreloadIndex": 594,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Acid.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 7001846335067455534 },
+			"m_PreloadIndex": 594,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Acid.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5766494848407699410 },
+			"m_PreloadIndex": 594,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Acid.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -318974274099806162 },
+			"m_PreloadIndex": 594,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Acid.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 7329828047380938798 },
+			"m_PreloadIndex": 594,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Acid.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -4540159952167043026 },
+			"m_PreloadIndex": 594,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Acid.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 2822523870472110126 },
+			"m_PreloadIndex": 594,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Acid.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8403365907426246610 },
+			"m_PreloadIndex": 594,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Acid.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7230014787881730002 },
+			"m_PreloadIndex": 594,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Acid.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -2079184951275552722 },
+			"m_PreloadIndex": 594,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Algae.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 5962427079774444567 },
+			"m_PreloadIndex": 576,
+			"m_PreloadSize": 18
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Algae.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1558890739064366057 },
+			"m_PreloadIndex": 576,
+			"m_PreloadSize": 18
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Algae.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -9172709202578760681 },
+			"m_PreloadIndex": 576,
+			"m_PreloadSize": 18
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Algae.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6235988545963039767 },
+			"m_PreloadIndex": 576,
+			"m_PreloadSize": 18
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Algae.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1471139269686074391 },
+			"m_PreloadIndex": 576,
+			"m_PreloadSize": 18
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Algae.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8192862024269489129 },
+			"m_PreloadIndex": 576,
+			"m_PreloadSize": 18
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Algae.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5759574796996895721 },
+			"m_PreloadIndex": 576,
+			"m_PreloadSize": 18
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Algae.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -3069983880117806057 },
+			"m_PreloadIndex": 576,
+			"m_PreloadSize": 18
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Algae.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1163604328055839767 },
+			"m_PreloadIndex": 576,
+			"m_PreloadSize": 18
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Algae.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8088488392921834473 },
+			"m_PreloadIndex": 576,
+			"m_PreloadSize": 18
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Algae.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8223931886695015401 },
+			"m_PreloadIndex": 576,
+			"m_PreloadSize": 18
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Algae.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7253262267199579113 },
+			"m_PreloadIndex": 576,
+			"m_PreloadSize": 18
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Algae.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6002612055654669335 },
+			"m_PreloadIndex": 576,
+			"m_PreloadSize": 18
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Cement.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1627366490843172477 },
+			"m_PreloadIndex": 529,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Cement.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 4757151828708347517 },
+			"m_PreloadIndex": 529,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Cement.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5236642841308901763 },
+			"m_PreloadIndex": 529,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Cement.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -4224491482736243075 },
+			"m_PreloadIndex": 529,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Cement.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6339703849043873405 },
+			"m_PreloadIndex": 529,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Cement.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -3391985411427414403 },
+			"m_PreloadIndex": 529,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Cement.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 4775508687866941053 },
+			"m_PreloadIndex": 529,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Cement.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 4431216539358711421 },
+			"m_PreloadIndex": 529,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Cement.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5781908582827766147 },
+			"m_PreloadIndex": 529,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Cement.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5320856124380098947 },
+			"m_PreloadIndex": 529,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Cement.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8530549702012907907 },
+			"m_PreloadIndex": 529,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Cement.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7086948434774667651 },
+			"m_PreloadIndex": 529,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Cement.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6925388597050945923 },
+			"m_PreloadIndex": 529,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Cement.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6494232449387803011 },
+			"m_PreloadIndex": 529,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Cement.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 3856755607211789949 },
+			"m_PreloadIndex": 529,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Cement.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6345686443826229635 },
+			"m_PreloadIndex": 529,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Ceramics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -2283348658896183716 },
+			"m_PreloadIndex": 16,
+			"m_PreloadSize": 26
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Ceramics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 8982476421317385820 },
+			"m_PreloadIndex": 16,
+			"m_PreloadSize": 26
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Ceramics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -425063645644726692 },
+			"m_PreloadIndex": 16,
+			"m_PreloadSize": 26
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Ceramics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5770359180275556772 },
+			"m_PreloadIndex": 16,
+			"m_PreloadSize": 26
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Ceramics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -624735892647715236 },
+			"m_PreloadIndex": 16,
+			"m_PreloadSize": 26
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Ceramics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1109821532090523228 },
+			"m_PreloadIndex": 16,
+			"m_PreloadSize": 26
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Ceramics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 5022796045014523484 },
+			"m_PreloadIndex": 16,
+			"m_PreloadSize": 26
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Ceramics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 3882620812524314204 },
+			"m_PreloadIndex": 16,
+			"m_PreloadSize": 26
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Ceramics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1419533059310690724 },
+			"m_PreloadIndex": 16,
+			"m_PreloadSize": 26
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Ceramics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 3831219713537728092 },
+			"m_PreloadIndex": 16,
+			"m_PreloadSize": 26
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Ceramics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8767058646537216420 },
+			"m_PreloadIndex": 16,
+			"m_PreloadSize": 26
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Ceramics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 3481518530924371548 },
+			"m_PreloadIndex": 16,
+			"m_PreloadSize": 26
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Ceramics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5405151604619288996 },
+			"m_PreloadIndex": 16,
+			"m_PreloadSize": 26
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Ceramics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 3551237787393646172 },
+			"m_PreloadIndex": 16,
+			"m_PreloadSize": 26
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Ceramics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6494308454629122468 },
+			"m_PreloadIndex": 16,
+			"m_PreloadSize": 26
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Ceramics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 2473269660499041884 },
+			"m_PreloadIndex": 16,
+			"m_PreloadSize": 26
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Ceramics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1561268627098361436 },
+			"m_PreloadIndex": 16,
+			"m_PreloadSize": 26
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Ceramics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6217291886089413028 },
+			"m_PreloadIndex": 16,
+			"m_PreloadSize": 26
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Ceramics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1923360278799262116 },
+			"m_PreloadIndex": 16,
+			"m_PreloadSize": 26
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Ceramics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6335856651801469348 },
+			"m_PreloadIndex": 16,
+			"m_PreloadSize": 26
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Ceramics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6934527867828314532 },
+			"m_PreloadIndex": 16,
+			"m_PreloadSize": 26
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Clay.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6336896673665130819 },
+			"m_PreloadIndex": 280,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Clay.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5343684266810220867 },
+			"m_PreloadIndex": 280,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Clay.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 3463425402053123773 },
+			"m_PreloadIndex": 280,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Clay.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5721585568560456003 },
+			"m_PreloadIndex": 280,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Clay.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7280297834472874307 },
+			"m_PreloadIndex": 280,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Clay.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 5683664362441137853 },
+			"m_PreloadIndex": 280,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Clay.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 3117021488726924989 },
+			"m_PreloadIndex": 280,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Clay.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 3819111179789917885 },
+			"m_PreloadIndex": 280,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Clay.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6599750120417844925 },
+			"m_PreloadIndex": 280,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Clay.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -4522418639669371203 },
+			"m_PreloadIndex": 280,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Clay.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 4744202234143235773 },
+			"m_PreloadIndex": 280,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Clay.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7607977268890313027 },
+			"m_PreloadIndex": 280,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Copper.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 3702360802559388631 },
+			"m_PreloadIndex": 345,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Copper.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8239794038736622633 },
+			"m_PreloadIndex": 345,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Copper.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 4222402979262950359 },
+			"m_PreloadIndex": 345,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Copper.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 5464590068506487767 },
+			"m_PreloadIndex": 345,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Copper.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -4441824030178481193 },
+			"m_PreloadIndex": 345,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Copper.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 4325810120062462935 },
+			"m_PreloadIndex": 345,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Copper.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -4319508750886966313 },
+			"m_PreloadIndex": 345,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Copper.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 2685145520573770711 },
+			"m_PreloadIndex": 345,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Copper.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -2762732881746400297 },
+			"m_PreloadIndex": 345,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Copper.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5430044937888601129 },
+			"m_PreloadIndex": 345,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Copper.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -4219130928490353705 },
+			"m_PreloadIndex": 345,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Copper.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5214583906697417769 },
+			"m_PreloadIndex": 345,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Copper.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -3213967107867612201 },
+			"m_PreloadIndex": 345,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Copper.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -2647890501863019561 },
+			"m_PreloadIndex": 345,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Dynamite.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -2168927946050641617 },
+			"m_PreloadIndex": 426,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Dynamite.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6467798789203173073 },
+			"m_PreloadIndex": 426,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Dynamite.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7593427634844016337 },
+			"m_PreloadIndex": 426,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Dynamite.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 3537862710228803887 },
+			"m_PreloadIndex": 426,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Dynamite.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 2015730892532277551 },
+			"m_PreloadIndex": 426,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Dynamite.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -3401150725824323281 },
+			"m_PreloadIndex": 426,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Dynamite.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6571129395530768081 },
+			"m_PreloadIndex": 426,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Dynamite.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1541000658694824239 },
+			"m_PreloadIndex": 426,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Dynamite.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -287096098748243665 },
+			"m_PreloadIndex": 426,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Dynamite.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1506993833868779823 },
+			"m_PreloadIndex": 426,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Dynamite.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5088804581844393681 },
+			"m_PreloadIndex": 426,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Dynamite.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8986683657944833745 },
+			"m_PreloadIndex": 426,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Dynamite.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -3803075888122568401 },
+			"m_PreloadIndex": 426,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Dynamite.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 5817733706975732015 },
+			"m_PreloadIndex": 426,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Dynamite.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1413707930221142319 },
+			"m_PreloadIndex": 426,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Dynamite.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 3236581830689022255 },
+			"m_PreloadIndex": 426,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Dynamite.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -4642702359029030609 },
+			"m_PreloadIndex": 426,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Dynamite.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 992904023023542575 },
+			"m_PreloadIndex": 426,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Dynamite.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 2507957598274904367 },
+			"m_PreloadIndex": 426,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Dynamite.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 5070847400239489327 },
+			"m_PreloadIndex": 426,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Earth.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7444931384661409160 },
+			"m_PreloadIndex": 211,
+			"m_PreloadSize": 11
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Earth.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6751231024611687816 },
+			"m_PreloadIndex": 211,
+			"m_PreloadSize": 11
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Earth.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8624123486929517960 },
+			"m_PreloadIndex": 211,
+			"m_PreloadSize": 11
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Earth.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6395858384497312376 },
+			"m_PreloadIndex": 211,
+			"m_PreloadSize": 11
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Earth.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 9161417154469397112 },
+			"m_PreloadIndex": 211,
+			"m_PreloadSize": 11
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Earth.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -4599793258996137352 },
+			"m_PreloadIndex": 211,
+			"m_PreloadSize": 11
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/EarthModal.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 4595527242285174663 },
+			"m_PreloadIndex": 2,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/EarthModal.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 5954904573388246919 },
+			"m_PreloadIndex": 2,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/EarthModal.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -2329964736812691577 },
+			"m_PreloadIndex": 2,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/EarthModalBoosted.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -2275130328444979612 },
+			"m_PreloadIndex": 9,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/EarthModalBoosted.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 7351845678133786212 },
+			"m_PreloadIndex": 9,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/EarthModalBoosted.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -122542579032541596 },
+			"m_PreloadIndex": 9,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Energy.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 4236631137988757086 },
+			"m_PreloadIndex": 325,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Energy.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6526038325036500574 },
+			"m_PreloadIndex": 325,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Energy.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7335449221474040226 },
+			"m_PreloadIndex": 325,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Energy.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 8644030365789570654 },
+			"m_PreloadIndex": 325,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Energy.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -4177846853531941282 },
+			"m_PreloadIndex": 325,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Energy.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -3660994910560139682 },
+			"m_PreloadIndex": 325,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Energy.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -459378255922149794 },
+			"m_PreloadIndex": 325,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Energy.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 2226602524434810462 },
+			"m_PreloadIndex": 325,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Energy.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6421424560906094174 },
+			"m_PreloadIndex": 325,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Energy.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 2792539107114862174 },
+			"m_PreloadIndex": 325,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Energy.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -2773456807396522402 },
+			"m_PreloadIndex": 325,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Energy.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 5489772901564728926 },
+			"m_PreloadIndex": 325,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Energy.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6248425278587455070 },
+			"m_PreloadIndex": 325,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Energy.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -399558670268971426 },
+			"m_PreloadIndex": 325,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fiberglass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5954442830999035252 },
+			"m_PreloadIndex": 454,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fiberglass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6164309816006828684 },
+			"m_PreloadIndex": 454,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fiberglass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5674609586071117172 },
+			"m_PreloadIndex": 454,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fiberglass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 4020520448400384652 },
+			"m_PreloadIndex": 454,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fiberglass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8660984004848491892 },
+			"m_PreloadIndex": 454,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fiberglass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7354444900467252596 },
+			"m_PreloadIndex": 454,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fiberglass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1015450796778124 },
+			"m_PreloadIndex": 454,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fiberglass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -3882345943183105396 },
+			"m_PreloadIndex": 454,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fiberglass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5968055550478687604 },
+			"m_PreloadIndex": 454,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fiberglass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 8539709456640205452 },
+			"m_PreloadIndex": 454,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fiberglass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5119593546127678836 },
+			"m_PreloadIndex": 454,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fiberglass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8012598320955759988 },
+			"m_PreloadIndex": 454,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fiberglass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8666417643390803316 },
+			"m_PreloadIndex": 454,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fiberglass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 9004366028787901068 },
+			"m_PreloadIndex": 454,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fiberglass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7652203446240451956 },
+			"m_PreloadIndex": 454,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fiberglass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6183946272550460788 },
+			"m_PreloadIndex": 454,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fiberglass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -2165428212918164852 },
+			"m_PreloadIndex": 454,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fiberglass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 5472997067411317388 },
+			"m_PreloadIndex": 454,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fiberglass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -2913585036396174708 },
+			"m_PreloadIndex": 454,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fiberglass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7404084423459577204 },
+			"m_PreloadIndex": 454,
+			"m_PreloadSize": 25
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fuel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6610322086876437559 },
+			"m_PreloadIndex": 67,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fuel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -2029184898271173687 },
+			"m_PreloadIndex": 67,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fuel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 8935956149638833097 },
+			"m_PreloadIndex": 67,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fuel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6739555172099906615 },
+			"m_PreloadIndex": 67,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fuel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 7183502497914397641 },
+			"m_PreloadIndex": 67,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fuel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5008209786458889271 },
+			"m_PreloadIndex": 67,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fuel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 3344513160268063689 },
+			"m_PreloadIndex": 67,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fuel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -4236628208132316215 },
+			"m_PreloadIndex": 67,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fuel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -3387880500736515127 },
+			"m_PreloadIndex": 67,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fuel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8240637004207905847 },
+			"m_PreloadIndex": 67,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fuel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 9066165038718755785 },
+			"m_PreloadIndex": 67,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fuel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 4869732923919934409 },
+			"m_PreloadIndex": 67,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fuel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1153084500340155337 },
+			"m_PreloadIndex": 67,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fuel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7800065836354788407 },
+			"m_PreloadIndex": 67,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fuel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1967309202059779127 },
+			"m_PreloadIndex": 67,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Fuel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 5626694130493793225 },
+			"m_PreloadIndex": 67,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Gas.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6060745674563343591 },
+			"m_PreloadIndex": 44,
+			"m_PreloadSize": 23
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Gas.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -281547688344573159 },
+			"m_PreloadIndex": 44,
+			"m_PreloadSize": 23
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Gas.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 2439936834016488217 },
+			"m_PreloadIndex": 44,
+			"m_PreloadSize": 23
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Gas.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5194375834737005799 },
+			"m_PreloadIndex": 44,
+			"m_PreloadSize": 23
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Gas.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1468422981573061401 },
+			"m_PreloadIndex": 44,
+			"m_PreloadSize": 23
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Gas.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1492467006677144807 },
+			"m_PreloadIndex": 44,
+			"m_PreloadSize": 23
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Gas.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1534711549089196825 },
+			"m_PreloadIndex": 44,
+			"m_PreloadSize": 23
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Gas.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -4177109667750630631 },
+			"m_PreloadIndex": 44,
+			"m_PreloadSize": 23
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Gas.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6047687036644971751 },
+			"m_PreloadIndex": 44,
+			"m_PreloadSize": 23
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Gas.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7219010713701733607 },
+			"m_PreloadIndex": 44,
+			"m_PreloadSize": 23
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Gas.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6270845869049031449 },
+			"m_PreloadIndex": 44,
+			"m_PreloadSize": 23
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Gas.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -3254304265867580647 },
+			"m_PreloadIndex": 44,
+			"m_PreloadSize": 23
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Gas.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -101139585745048807 },
+			"m_PreloadIndex": 44,
+			"m_PreloadSize": 23
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Gas.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -2187800685602231527 },
+			"m_PreloadIndex": 44,
+			"m_PreloadSize": 23
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Gas.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1839192043933772569 },
+			"m_PreloadIndex": 44,
+			"m_PreloadSize": 23
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Gas.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1657029255421252839 },
+			"m_PreloadIndex": 44,
+			"m_PreloadSize": 23
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Gas.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -3582253257342997735 },
+			"m_PreloadIndex": 44,
+			"m_PreloadSize": 23
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Gas.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -332983149579621607 },
+			"m_PreloadIndex": 44,
+			"m_PreloadSize": 23
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/GenericRuin.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 5095623307447695810 },
+			"m_PreloadIndex": 382,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/GenericRuin.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6542379170659763774 },
+			"m_PreloadIndex": 382,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/GenericRuin.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 125199302445038018 },
+			"m_PreloadIndex": 382,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Glass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 5255417176746390999 },
+			"m_PreloadIndex": 239,
+			"m_PreloadSize": 27
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Glass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 2458413710051603927 },
+			"m_PreloadIndex": 239,
+			"m_PreloadSize": 27
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Glass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 5676868870215005655 },
+			"m_PreloadIndex": 239,
+			"m_PreloadSize": 27
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Glass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8596369449699543593 },
+			"m_PreloadIndex": 239,
+			"m_PreloadSize": 27
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Glass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 9126533795298047447 },
+			"m_PreloadIndex": 239,
+			"m_PreloadSize": 27
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Glass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 7484385794448717271 },
+			"m_PreloadIndex": 239,
+			"m_PreloadSize": 27
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Glass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6899089076947744215 },
+			"m_PreloadIndex": 239,
+			"m_PreloadSize": 27
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Glass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7379069233567205929 },
+			"m_PreloadIndex": 239,
+			"m_PreloadSize": 27
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Glass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7548986546893982249 },
+			"m_PreloadIndex": 239,
+			"m_PreloadSize": 27
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Glass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -2395890232905468457 },
+			"m_PreloadIndex": 239,
+			"m_PreloadSize": 27
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Glass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8299851189655538217 },
+			"m_PreloadIndex": 239,
+			"m_PreloadSize": 27
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Glass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 3635890723622057431 },
+			"m_PreloadIndex": 239,
+			"m_PreloadSize": 27
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Glass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 5044577183642842583 },
+			"m_PreloadIndex": 239,
+			"m_PreloadSize": 27
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Glass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 5905369253130761687 },
+			"m_PreloadIndex": 239,
+			"m_PreloadSize": 27
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Glass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8206103828109036073 },
+			"m_PreloadIndex": 239,
+			"m_PreloadSize": 27
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Glass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -2307529890084129321 },
+			"m_PreloadIndex": 239,
+			"m_PreloadSize": 27
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Glass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6328586506748070441 },
+			"m_PreloadIndex": 239,
+			"m_PreloadSize": 27
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Glass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 7798335745508931031 },
+			"m_PreloadIndex": 239,
+			"m_PreloadSize": 27
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Glass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 8535673635822925271 },
+			"m_PreloadIndex": 239,
+			"m_PreloadSize": 27
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Glass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 323521859075405271 },
+			"m_PreloadIndex": 239,
+			"m_PreloadSize": 27
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Glass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 3471327240714941911 },
+			"m_PreloadIndex": 239,
+			"m_PreloadSize": 27
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Glass.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1918259247852587561 },
+			"m_PreloadIndex": 239,
+			"m_PreloadSize": 27
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Heat.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1638743302496904604 },
+			"m_PreloadIndex": 222,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Heat.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 356117250370889116 },
+			"m_PreloadIndex": 222,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Heat.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 2004184507223172508 },
+			"m_PreloadIndex": 222,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Heat.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6012219315175417244 },
+			"m_PreloadIndex": 222,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Heat.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8477897775830145636 },
+			"m_PreloadIndex": 222,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Heat.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6255945270280381852 },
+			"m_PreloadIndex": 222,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Heat.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 71130170616898972 },
+			"m_PreloadIndex": 222,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Heat.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 7737939950783096220 },
+			"m_PreloadIndex": 222,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Heat.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 3305253219870172572 },
+			"m_PreloadIndex": 222,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Heat.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -4062133385408748132 },
+			"m_PreloadIndex": 222,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Heat.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6345293279605089692 },
+			"m_PreloadIndex": 222,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Heat.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5365708045701290596 },
+			"m_PreloadIndex": 222,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Hydrogen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -3213470448582286751 },
+			"m_PreloadIndex": 188,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Hydrogen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -2354279935465643423 },
+			"m_PreloadIndex": 188,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Hydrogen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 2619653858585715297 },
+			"m_PreloadIndex": 188,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Hydrogen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5058181026368216479 },
+			"m_PreloadIndex": 188,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Hydrogen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -4254636209377140127 },
+			"m_PreloadIndex": 188,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Hydrogen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 5118277603478970977 },
+			"m_PreloadIndex": 188,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Hydrogen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 3362155877349368417 },
+			"m_PreloadIndex": 188,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Hydrogen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 7267744427952939617 },
+			"m_PreloadIndex": 188,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Hydrogen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 3820617303904985697 },
+			"m_PreloadIndex": 188,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Hydrogen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 5526263030520259169 },
+			"m_PreloadIndex": 188,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Hydrogen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7179412664022556063 },
+			"m_PreloadIndex": 188,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Hydrogen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -3133699875027770783 },
+			"m_PreloadIndex": 188,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Hydrogen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1141442929985823329 },
+			"m_PreloadIndex": 188,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Hydrogen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -648444693043633567 },
+			"m_PreloadIndex": 188,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Lava.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8020619992573611200 },
+			"m_PreloadIndex": 552,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Lava.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6499701624679625536 },
+			"m_PreloadIndex": 552,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Lava.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 7268211522856022848 },
+			"m_PreloadIndex": 552,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Lava.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6773301774851240768 },
+			"m_PreloadIndex": 552,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Lava.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8409638519781526720 },
+			"m_PreloadIndex": 552,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Lava.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5084475081830894784 },
+			"m_PreloadIndex": 552,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Lava.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7463952701920054464 },
+			"m_PreloadIndex": 552,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Lava.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7457084193936248000 },
+			"m_PreloadIndex": 552,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Lava.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6476970954338077888 },
+			"m_PreloadIndex": 552,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Lava.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 2105690074062648128 },
+			"m_PreloadIndex": 552,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Lava.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5898060502917188800 },
+			"m_PreloadIndex": 552,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Lava.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 680600135037875008 },
+			"m_PreloadIndex": 552,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Lava.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 710676844520010560 },
+			"m_PreloadIndex": 552,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Lava.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1610773992863494976 },
+			"m_PreloadIndex": 552,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Lava.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6823380656698690752 },
+			"m_PreloadIndex": 552,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Lava.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8646846657990692032 },
+			"m_PreloadIndex": 552,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Lava.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6576257047132900544 },
+			"m_PreloadIndex": 552,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Mud.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -4896509033859778737 },
+			"m_PreloadIndex": 613,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Mud.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6832025131941689167 },
+			"m_PreloadIndex": 613,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Mud.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -3322099341294373041 },
+			"m_PreloadIndex": 613,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Mud.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -773956078970603697 },
+			"m_PreloadIndex": 613,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Mud.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -659896757323761841 },
+			"m_PreloadIndex": 613,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Mud.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6741377483933092017 },
+			"m_PreloadIndex": 613,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Mud.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1257422650452932431 },
+			"m_PreloadIndex": 613,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Mud.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1954440414443796303 },
+			"m_PreloadIndex": 613,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Mud.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6382869214930859855 },
+			"m_PreloadIndex": 613,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Mud.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1132106547776059215 },
+			"m_PreloadIndex": 613,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Mud.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 5001279547766142799 },
+			"m_PreloadIndex": 613,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Mud.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6593158499987421007 },
+			"m_PreloadIndex": 613,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Mud.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8293101025726695601 },
+			"m_PreloadIndex": 613,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Mud.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1383454391345739599 },
+			"m_PreloadIndex": 613,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oil.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7588401716371203060 },
+			"m_PreloadIndex": 508,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oil.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -777678910042678260 },
+			"m_PreloadIndex": 508,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oil.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -14401900256437236 },
+			"m_PreloadIndex": 508,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oil.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 7376940753188019212 },
+			"m_PreloadIndex": 508,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oil.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 7403514731269315596 },
+			"m_PreloadIndex": 508,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oil.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 3947902565297282060 },
+			"m_PreloadIndex": 508,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oil.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1401738005364136972 },
+			"m_PreloadIndex": 508,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oil.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 8597747577253583884 },
+			"m_PreloadIndex": 508,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oil.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -4869320357898494964 },
+			"m_PreloadIndex": 508,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oil.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5728004024027194356 },
+			"m_PreloadIndex": 508,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oil.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -278341780327638004 },
+			"m_PreloadIndex": 508,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oil.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1220632390649455604 },
+			"m_PreloadIndex": 508,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oil.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6206531594556333068 },
+			"m_PreloadIndex": 508,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oil.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1565527591302931444 },
+			"m_PreloadIndex": 508,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oxygen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -3514608599788313251 },
+			"m_PreloadIndex": 489,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oxygen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 8537705755568874845 },
+			"m_PreloadIndex": 489,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oxygen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1580169781232772445 },
+			"m_PreloadIndex": 489,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oxygen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1461485085671662941 },
+			"m_PreloadIndex": 489,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oxygen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 2001942347539653981 },
+			"m_PreloadIndex": 489,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oxygen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1952390973260520099 },
+			"m_PreloadIndex": 489,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oxygen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -2224708616058198691 },
+			"m_PreloadIndex": 489,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oxygen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 4827397345670505821 },
+			"m_PreloadIndex": 489,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oxygen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 3213525977521825117 },
+			"m_PreloadIndex": 489,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oxygen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 3479938898978841949 },
+			"m_PreloadIndex": 489,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oxygen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8354795174154427043 },
+			"m_PreloadIndex": 489,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oxygen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -4021377450806106787 },
+			"m_PreloadIndex": 489,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oxygen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1887572289138154147 },
+			"m_PreloadIndex": 489,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Oxygen.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1758731945528304989 },
+			"m_PreloadIndex": 489,
+			"m_PreloadSize": 19
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8512608127838092046 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1591300666843235570 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 2246765263433532658 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7981624490010966798 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7332010449492605710 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6687784318098569998 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -4091142975180864270 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7466946326117448462 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6483116607339857138 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6738034240320799986 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6086261471640388850 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 164342533867275506 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -481239455106235150 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -2487648694635232014 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -321181526212311822 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 4523611162462749938 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 8810963893697807602 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7368330436915657486 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1709570766754841842 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5448049020310944526 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7654014013394221838 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -101273886509464334 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1531640744508095246 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5966118021155945230 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 8761287141279761650 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 8128225420564071666 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 7388432046212941042 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Plastics.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 2090193035082171634 },
+			"m_PreloadIndex": 148,
+			"m_PreloadSize": 33
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sand.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5297918850171331298 },
+			"m_PreloadIndex": 304,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sand.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 729796589813177630 },
+			"m_PreloadIndex": 304,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sand.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 4954449718135758110 },
+			"m_PreloadIndex": 304,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sand.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 7155603472491945246 },
+			"m_PreloadIndex": 304,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sand.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 63939783682825502 },
+			"m_PreloadIndex": 304,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sand.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -489991107654443746 },
+			"m_PreloadIndex": 304,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sand.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 2300611392520789278 },
+			"m_PreloadIndex": 304,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sand.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 314949399888731422 },
+			"m_PreloadIndex": 304,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sand.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5194311828334764770 },
+			"m_PreloadIndex": 304,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sand.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 8384122548784930078 },
+			"m_PreloadIndex": 304,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sand.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 5111229068081569054 },
+			"m_PreloadIndex": 304,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sand.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1256002363075271966 },
+			"m_PreloadIndex": 304,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sand.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6040336831346449694 },
+			"m_PreloadIndex": 304,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sand.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 7056273049907764510 },
+			"m_PreloadIndex": 304,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sand.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 4219819647762701598 },
+			"m_PreloadIndex": 304,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sand.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -2136243049853936354 },
+			"m_PreloadIndex": 304,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Seawater.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 5843442293170977432 },
+			"m_PreloadIndex": 266,
+			"m_PreloadSize": 14
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Seawater.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1835692453125342568 },
+			"m_PreloadIndex": 266,
+			"m_PreloadSize": 14
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Seawater.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8579396484282369384 },
+			"m_PreloadIndex": 266,
+			"m_PreloadSize": 14
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Seawater.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 122525479021001368 },
+			"m_PreloadIndex": 266,
+			"m_PreloadSize": 14
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Seawater.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1434633576022394216 },
+			"m_PreloadIndex": 266,
+			"m_PreloadSize": 14
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Seawater.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 606593873533287064 },
+			"m_PreloadIndex": 266,
+			"m_PreloadSize": 14
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Seawater.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 5480772646121192088 },
+			"m_PreloadIndex": 266,
+			"m_PreloadSize": 14
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Seawater.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -524741412441474408 },
+			"m_PreloadIndex": 266,
+			"m_PreloadSize": 14
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Seawater.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -3955545483235214696 },
+			"m_PreloadIndex": 266,
+			"m_PreloadSize": 14
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/ShovelDyno.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -475701918230066092 },
+			"m_PreloadIndex": 632,
+			"m_PreloadSize": 14
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/ShovelDyno.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 7907421834838920276 },
+			"m_PreloadIndex": 632,
+			"m_PreloadSize": 14
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/ShovelDyno.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 8273437468264221780 },
+			"m_PreloadIndex": 632,
+			"m_PreloadSize": 14
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/ShovelDyno.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -888961862156825516 },
+			"m_PreloadIndex": 632,
+			"m_PreloadSize": 14
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/ShovelDyno.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1484554976231410772 },
+			"m_PreloadIndex": 632,
+			"m_PreloadSize": 14
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/ShovelDyno.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 2798301867009035348 },
+			"m_PreloadIndex": 632,
+			"m_PreloadSize": 14
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/ShovelDyno.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7585213093250544556 },
+			"m_PreloadIndex": 632,
+			"m_PreloadSize": 14
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/ShovelDyno.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 4748983497041235028 },
+			"m_PreloadIndex": 632,
+			"m_PreloadSize": 14
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/ShovelDyno.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 3254139284320734292 },
+			"m_PreloadIndex": 632,
+			"m_PreloadSize": 14
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steam.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 9020058670861672234 },
+			"m_PreloadIndex": 127,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steam.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 2018138701222862634 },
+			"m_PreloadIndex": 127,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steam.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1843085082077339862 },
+			"m_PreloadIndex": 127,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steam.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 7041759721259294506 },
+			"m_PreloadIndex": 127,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steam.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 5631225165311401770 },
+			"m_PreloadIndex": 127,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steam.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1262363969012015318 },
+			"m_PreloadIndex": 127,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steam.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1912255329047060694 },
+			"m_PreloadIndex": 127,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steam.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 8019997741198303018 },
+			"m_PreloadIndex": 127,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steam.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -3927385850479747286 },
+			"m_PreloadIndex": 127,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steam.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1086469351367991082 },
+			"m_PreloadIndex": 127,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steam.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 576227668935794474 },
+			"m_PreloadIndex": 127,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steam.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 8999737948512345898 },
+			"m_PreloadIndex": 127,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steam.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -5533550896249086166 },
+			"m_PreloadIndex": 127,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steam.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 9102146181530935082 },
+			"m_PreloadIndex": 127,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steam.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 4350039253074337578 },
+			"m_PreloadIndex": 127,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steam.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -4198143881918652630 },
+			"m_PreloadIndex": 127,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1513665274917009280 },
+			"m_PreloadIndex": 105,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 4505252529702914176 },
+			"m_PreloadIndex": 105,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 7163454412462770304 },
+			"m_PreloadIndex": 105,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -2012616138495801216 },
+			"m_PreloadIndex": 105,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 3511335984510290048 },
+			"m_PreloadIndex": 105,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 3377761383684524160 },
+			"m_PreloadIndex": 105,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 8077654424712136832 },
+			"m_PreloadIndex": 105,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8128154983768045440 },
+			"m_PreloadIndex": 105,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6103988716858656896 },
+			"m_PreloadIndex": 105,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1701059014954928256 },
+			"m_PreloadIndex": 105,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6081634538842994560 },
+			"m_PreloadIndex": 105,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 5697834670538639488 },
+			"m_PreloadIndex": 105,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -548829659149023104 },
+			"m_PreloadIndex": 105,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 2559919570856593536 },
+			"m_PreloadIndex": 105,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 4807891103475124352 },
+			"m_PreloadIndex": 105,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 8923185219629041792 },
+			"m_PreloadIndex": 105,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Steel.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1072664664343230336 },
+			"m_PreloadIndex": 105,
+			"m_PreloadSize": 22
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Stone.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 3816271362257688520 },
+			"m_PreloadIndex": 364,
+			"m_PreloadSize": 16
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Stone.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 7979244634094802888 },
+			"m_PreloadIndex": 364,
+			"m_PreloadSize": 16
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Stone.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -2215614494118340664 },
+			"m_PreloadIndex": 364,
+			"m_PreloadSize": 16
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Stone.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1340976980551821368 },
+			"m_PreloadIndex": 364,
+			"m_PreloadSize": 16
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Stone.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 8146801480171886536 },
+			"m_PreloadIndex": 364,
+			"m_PreloadSize": 16
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Stone.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6545949172741466168 },
+			"m_PreloadIndex": 364,
+			"m_PreloadSize": 16
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Stone.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 8470558710905935816 },
+			"m_PreloadIndex": 364,
+			"m_PreloadSize": 16
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Stone.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7911178208431138872 },
+			"m_PreloadIndex": 364,
+			"m_PreloadSize": 16
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Stone.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 327766644167055304 },
+			"m_PreloadIndex": 364,
+			"m_PreloadSize": 16
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Stone.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -4348743640276625464 },
+			"m_PreloadIndex": 364,
+			"m_PreloadSize": 16
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Stone.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -3887172947347531832 },
+			"m_PreloadIndex": 364,
+			"m_PreloadSize": 16
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Storage.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6012985392350559966 },
+			"m_PreloadIndex": 181,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Storage.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 8120564285148037410 },
+			"m_PreloadIndex": 181,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Storage.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1195142733692927710 },
+			"m_PreloadIndex": 181,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/StorageEarth.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -3149076766756196215 },
+			"m_PreloadIndex": 480,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/StorageEarth.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 5476438796788478089 },
+			"m_PreloadIndex": 480,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/StorageEarth.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1188001478479662967 },
+			"m_PreloadIndex": 480,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/StorageFire.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 4500776684088034241 },
+			"m_PreloadIndex": 297,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/StorageFire.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -186027021061356607 },
+			"m_PreloadIndex": 297,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/StorageFire.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1443959560604910529 },
+			"m_PreloadIndex": 297,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/StorageRuin.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -3561514055733981641 },
+			"m_PreloadIndex": 393,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/StorageRuin.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 475129290945875511 },
+			"m_PreloadIndex": 393,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/StorageRuin.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1560187557589004745 },
+			"m_PreloadIndex": 393,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/StorageWater.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -2218913863346945034 },
+			"m_PreloadIndex": 1414,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/StorageWater.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6067363489682553866 },
+			"m_PreloadIndex": 1414,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/StorageWater.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6824962268601975798 },
+			"m_PreloadIndex": 1414,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sulfur.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1458459643316338494 },
+			"m_PreloadIndex": 646,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sulfur.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -567119802672807742 },
+			"m_PreloadIndex": 646,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sulfur.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6969048222502027458 },
+			"m_PreloadIndex": 646,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sulfur.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 5577192338189975746 },
+			"m_PreloadIndex": 646,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sulfur.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 8752867466655957186 },
+			"m_PreloadIndex": 646,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sulfur.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1688625712726606018 },
+			"m_PreloadIndex": 646,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sulfur.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -4742025985499529022 },
+			"m_PreloadIndex": 646,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sulfur.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1927354322677203138 },
+			"m_PreloadIndex": 646,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sulfur.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -332562463134121790 },
+			"m_PreloadIndex": 646,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sulfur.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1214182088662384446 },
+			"m_PreloadIndex": 646,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sulfur.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -4519123546983366462 },
+			"m_PreloadIndex": 646,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sulfur.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 7612609206839148738 },
+			"m_PreloadIndex": 646,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sulfur.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -3776226261281406782 },
+			"m_PreloadIndex": 646,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sulfur.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1108648665543016254 },
+			"m_PreloadIndex": 646,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sulfur.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 8231138104285331650 },
+			"m_PreloadIndex": 646,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/Factories/FactoryFiles/Sulfur.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 7718767876024697026 },
+			"m_PreloadIndex": 646,
+			"m_PreloadSize": 21
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/UpgradeParticles.prefab": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1354364891423235149 },
+			"m_PreloadIndex": 400,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/CraftWorld/UpgradeParticlesWorkshop.prefab": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -4997914204283918557 },
+			"m_PreloadIndex": 88,
+			"m_PreloadSize": 17
+		},
+		"Assets/Scenes/Game/Craft/Images/ButtonOutline.png": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 2901456564249042226 },
+			"m_PreloadIndex": 487,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Craft/Images/ButtonOutline.png": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 2326042145606343986 },
+			"m_PreloadIndex": 487,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Craft/Images/ClockHand.png": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8324263597905045994 },
+			"m_PreloadIndex": 451,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Craft/Images/ClockHand.png": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -2176869466916809194 },
+			"m_PreloadIndex": 451,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Craft/Images/ClockHouse.png": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8642225749893513291 },
+			"m_PreloadIndex": 0,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Craft/Images/ClockHouse.png": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -1319696835993075787 },
+			"m_PreloadIndex": 0,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Craft/Images/GlowWhite.png": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6317259116157286382 },
+			"m_PreloadIndex": 380,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Craft/Images/GlowWhite.png": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 10577406412965906 },
+			"m_PreloadIndex": 380,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Craft/Images/PlayIcon.png": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 3887497953540156183 },
+			"m_PreloadIndex": 209,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Craft/Images/PlayIcon.png": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 2103209546845694743 },
+			"m_PreloadIndex": 209,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Craft/Images/Shine.png": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7794134140450257559 },
+			"m_PreloadIndex": 417,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Craft/Images/Shine.png": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7234559930199521943 },
+			"m_PreloadIndex": 417,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Craft/Images/SwappingIcon.png": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -3420702621281767826 },
+			"m_PreloadIndex": 527,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Craft/Images/SwappingIcon.png": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 1728651020559691374 },
+			"m_PreloadIndex": 527,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Craft/ImagesNoAtlas/ButtonOutlineSimple.png": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -4363934756243189189 },
+			"m_PreloadIndex": 574,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Craft/ImagesNoAtlas/ButtonOutlineSimple.png": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 3986983789637325371 },
+			"m_PreloadIndex": 574,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Craft/ImagesNoAtlas/ButtonWhite.png": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 4390056145798380038 },
+			"m_PreloadIndex": 550,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Craft/ImagesNoAtlas/ButtonWhite.png": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -649020042522969594 },
+			"m_PreloadIndex": 550,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/AdIcon.png": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 6736788646271435435 },
+			"m_PreloadIndex": 391,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/PlayerBase/PlayerBaseImages/CraftFloor2.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -6407755342732466512 },
+			"m_PreloadIndex": 419,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/PlayerBase/PlayerBaseImages/CraftFloor2.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -7777317853470005584 },
+			"m_PreloadIndex": 419,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/PlayerBase/PlayerBaseImages/CraftFloor2.aseprite": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -8042272911037700432 },
+			"m_PreloadIndex": 419,
+			"m_PreloadSize": 7
+		},
+		"Assets/Scenes/Game/_SpriteAtlas/SpriteAtlasPixelArt.spriteatlasv2": {
+			"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": -576274190266363493 },
+			"m_PreloadIndex": 667,
+			"m_PreloadSize": 747
+		}
+	},
+	"m_CorrespondingSourceObject": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 0 },
+	"m_Dependencies": [
+		"cab-0ae65803aba3422a9054d1940ec38bc5",
+		"cab-58dc5509410618852e24c11464b33392",
+		"cab-76e17533b0e6e7b36ed3db3344600425",
+		"cab-84a7b3a974f576d922130c87267a0e2d",
+		"cab-9a03ffa45ee1d2c78036157d5b95583d",
+		"cab-9afc6b1b04599ca34803befdb2bbe247",
+		"cab-f9c7c37314a92a228c02a487d7a33491"
+	],
+	"m_ExplicitDataLayout": 1,
+	"m_HideFlags": 0,
+	"m_IsStreamedSceneAssetBundle": false,
+	"m_MainAsset": {
+		"m_Asset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 0 },
+		"m_PreloadIndex": 0,
+		"m_PreloadSize": 0
+	},
+	"m_Name": "ebb0eba6688e6cb31d0c3039c5cbb0c7.bundle",
+	"m_PathFlags": 0,
+	"m_PrefabAsset": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 0 },
+	"m_PrefabInstance": { "m_Collection": "cab-880a861d69fcaec29b416d6f163fcfcd", "m_PathID": 0 },
+	"m_PreloadTable": [],
+	"m_RuntimeCompatibility": 1,
+	"m_SceneHashes": {}
+}

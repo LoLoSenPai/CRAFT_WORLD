@@ -1,0 +1,33 @@
+{
+  "frames": {
+    "storage_0": {
+      "frame": {
+        "x": 4,
+        "y": 44,
+        "w": 64,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 80
+      }
+    }
+  },
+  "meta": {
+    "image": "Storage.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 128,
+      "h": 128
+    },
+    "scale": "1"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "frames": {
+    "energy_0": {
+      "frame": {
+        "x": 6,
+        "y": 48,
+        "w": 83,
+        "h": 93
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 83,
+        "h": 93
+      },
+      "sourceSize": {
+        "w": 83,
+        "h": 93
+      }
+    },
+    "energy_1": {
+      "frame": {
+        "x": 101,
+        "y": 49,
+        "w": 83,
+        "h": 92
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 83,
+        "h": 92
+      },
+      "sourceSize": {
+        "w": 83,
+        "h": 92
+      }
+    },
+    "energy_2": {
+      "frame": {
+        "x": 196,
+        "y": 52,
+        "w": 83,
+        "h": 89
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 83,
+        "h": 89
+      },
+      "sourceSize": {
+        "w": 83,
+        "h": 89
+      }
+    },
+    "energy_3": {
+      "frame": {
+        "x": 291,
+        "y": 55,
+        "w": 83,
+        "h": 86
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 83,
+        "h": 86
+      },
+      "sourceSize": {
+        "w": 83,
+        "h": 86
+      }
+    },
+    "energy_4": {
+      "frame": {
+        "x": 386,
+        "y": 56,
+        "w": 83,
+        "h": 85
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 83,
+        "h": 85
+      },
+      "sourceSize": {
+        "w": 83,
+        "h": 85
+      }
+    },
+    "energy_5": {
+      "frame": {
+        "x": 6,
+        "y": 153,
+        "w": 83,
+        "h": 97
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 83,
+        "h": 97
+      },
+      "sourceSize": {
+        "w": 83,
+        "h": 97
+      }
+    },
+    "energy_6": {
+      "frame": {
+        "x": 101,
+        "y": 153,
+        "w": 83,
+        "h": 97
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 83,
+        "h": 97
+      },
+      "sourceSize": {
+        "w": 83,
+        "h": 97
+      }
+    },
+    "energy_7": {
+      "frame": {
+        "x": 196,
+        "y": 154,
+        "w": 83,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 83,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 83,
+        "h": 96
+      }
+    },
+    "energy_8": {
+      "frame": {
+        "x": 291,
+        "y": 156,
+        "w": 83,
+        "h": 94
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 83,
+        "h": 94
+      },
+      "sourceSize": {
+        "w": 83,
+        "h": 94
+      }
+    },
+    "energy_9": {
+      "frame": {
+        "x": 386,
+        "y": 156,
+        "w": 83,
+        "h": 94
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 83,
+        "h": 94
+      },
+      "sourceSize": {
+        "w": 83,
+        "h": 94
+      }
+    }
+  },
+  "meta": {
+    "image": "Energy.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 512,
+      "h": 256
+    },
+    "scale": "1"
+  }
+}

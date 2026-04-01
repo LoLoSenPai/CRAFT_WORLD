@@ -1,0 +1,94 @@
+{
+	"m_AssetBundleName": "beb799dac9ce9a25fa99aaea24fe5c71.bundle",
+	"m_Container": {
+		"Assets/TextMesh Pro/Resources/Fonts \u0026 Materials/LiberationSans.ttf": {
+			"m_Asset": { "m_Collection": "cab-8ab576789ba5ae49c9be973fe90a07fc", "m_PathID": 2716190411336593533 },
+			"m_PreloadIndex": 4,
+			"m_PreloadSize": 4
+		},
+		"Assets/TextMesh Pro/Resources/Fonts \u0026 Materials/LiberationSans.ttf": {
+			"m_Asset": { "m_Collection": "cab-8ab576789ba5ae49c9be973fe90a07fc", "m_PathID": 5154489039226679421 },
+			"m_PreloadIndex": 4,
+			"m_PreloadSize": 4
+		},
+		"Assets/TextMesh Pro/Resources/Fonts \u0026 Materials/LiberationSans.ttf": {
+			"m_Asset": { "m_Collection": "cab-8ab576789ba5ae49c9be973fe90a07fc", "m_PathID": -3503001081822433155 },
+			"m_PreloadIndex": 4,
+			"m_PreloadSize": 4
+		},
+		"Assets/TextMesh Pro/Resources/Fonts \u0026 Materials/Roboto-Medium SDF Outline Thinner.mat": {
+			"m_Asset": { "m_Collection": "cab-8ab576789ba5ae49c9be973fe90a07fc", "m_PathID": -2470440415827094198 },
+			"m_PreloadIndex": 28,
+			"m_PreloadSize": 4
+		},
+		"Assets/TextMesh Pro/Resources/Fonts \u0026 Materials/Roboto-Medium SDF Outline.mat": {
+			"m_Asset": { "m_Collection": "cab-8ab576789ba5ae49c9be973fe90a07fc", "m_PathID": -8745320181334432807 },
+			"m_PreloadIndex": 0,
+			"m_PreloadSize": 4
+		},
+		"Assets/TextMesh Pro/Resources/Fonts \u0026 Materials/Roboto-Medium SDF Thicker.mat": {
+			"m_Asset": { "m_Collection": "cab-8ab576789ba5ae49c9be973fe90a07fc", "m_PathID": 1319026516111582160 },
+			"m_PreloadIndex": 24,
+			"m_PreloadSize": 4
+		},
+		"Assets/TextMesh Pro/Resources/Fonts \u0026 Materials/Roboto-Medium SDF.asset": {
+			"m_Asset": { "m_Collection": "cab-8ab576789ba5ae49c9be973fe90a07fc", "m_PathID": -5557347201790625189 },
+			"m_PreloadIndex": 16,
+			"m_PreloadSize": 8
+		},
+		"Assets/TextMesh Pro/Resources/Fonts \u0026 Materials/Roboto-Medium SDF.asset": {
+			"m_Asset": { "m_Collection": "cab-8ab576789ba5ae49c9be973fe90a07fc", "m_PathID": -3189198803697321381 },
+			"m_PreloadIndex": 16,
+			"m_PreloadSize": 8
+		},
+		"Assets/TextMesh Pro/Resources/Fonts \u0026 Materials/Roboto-Medium SDF.asset": {
+			"m_Asset": { "m_Collection": "cab-8ab576789ba5ae49c9be973fe90a07fc", "m_PathID": 2663108708801591899 },
+			"m_PreloadIndex": 16,
+			"m_PreloadSize": 8
+		},
+		"Assets/TextMesh Pro/Resources/Fonts \u0026 Materials/The Impostor SDF.asset": {
+			"m_Asset": { "m_Collection": "cab-8ab576789ba5ae49c9be973fe90a07fc", "m_PathID": 4704441755600748118 },
+			"m_PreloadIndex": 8,
+			"m_PreloadSize": 8
+		},
+		"Assets/TextMesh Pro/Resources/Fonts \u0026 Materials/The Impostor SDF.asset": {
+			"m_Asset": { "m_Collection": "cab-8ab576789ba5ae49c9be973fe90a07fc", "m_PathID": -6489439760379478442 },
+			"m_PreloadIndex": 8,
+			"m_PreloadSize": 8
+		},
+		"Assets/TextMesh Pro/Resources/Fonts \u0026 Materials/The Impostor SDF.asset": {
+			"m_Asset": { "m_Collection": "cab-8ab576789ba5ae49c9be973fe90a07fc", "m_PathID": 8374906069679537750 },
+			"m_PreloadIndex": 8,
+			"m_PreloadSize": 8
+		},
+		"Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader": {
+			"m_Asset": { "m_Collection": "cab-8ab576789ba5ae49c9be973fe90a07fc", "m_PathID": 7030032868776217633 },
+			"m_PreloadIndex": 34,
+			"m_PreloadSize": 1
+		},
+		"Assets/TextMesh Pro/Shaders/TMP_SDF.shader": {
+			"m_Asset": { "m_Collection": "cab-8ab576789ba5ae49c9be973fe90a07fc", "m_PathID": 683148379888368288 },
+			"m_PreloadIndex": 32,
+			"m_PreloadSize": 2
+		}
+	},
+	"m_CorrespondingSourceObject": { "m_Collection": "cab-8ab576789ba5ae49c9be973fe90a07fc", "m_PathID": 0 },
+	"m_Dependencies": [
+		"cab-84a7b3a974f576d922130c87267a0e2d"
+	],
+	"m_ExplicitDataLayout": 1,
+	"m_HideFlags": 0,
+	"m_IsStreamedSceneAssetBundle": false,
+	"m_MainAsset": {
+		"m_Asset": { "m_Collection": "cab-8ab576789ba5ae49c9be973fe90a07fc", "m_PathID": 0 },
+		"m_PreloadIndex": 0,
+		"m_PreloadSize": 0
+	},
+	"m_Name": "beb799dac9ce9a25fa99aaea24fe5c71.bundle",
+	"m_PathFlags": 0,
+	"m_PrefabAsset": { "m_Collection": "cab-8ab576789ba5ae49c9be973fe90a07fc", "m_PathID": 0 },
+	"m_PrefabInstance": { "m_Collection": "cab-8ab576789ba5ae49c9be973fe90a07fc", "m_PathID": 0 },
+	"m_PreloadTable": [],
+	"m_RuntimeCompatibility": 1,
+	"m_SceneHashes": {}
+}

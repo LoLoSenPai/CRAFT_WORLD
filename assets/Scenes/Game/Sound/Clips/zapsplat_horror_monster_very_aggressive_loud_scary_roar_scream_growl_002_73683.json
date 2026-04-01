@@ -1,0 +1,30 @@
+{
+	"m_Ambisonic": false,
+	"m_BitsPerSample": 16,
+	"m_Channels": 1,
+	"m_CompressionFormat": 7,
+	"m_CorrespondingSourceObject": { "m_Collection": "cab-0ae65803aba3422a9054d1940ec38bc5", "m_PathID": 0 },
+	"m_EditorCompressionFormat": 0,
+	"m_EditorResource": {
+		"m_Offset": 0,
+		"m_Size": 0,
+		"m_Source": ""
+	},
+	"m_Frequency": 44100,
+	"m_HideFlags": 0,
+	"m_IsTrackerFormat": false,
+	"m_Legacy3D": true,
+	"m_Length": 2.6159863,
+	"m_LoadInBackground": false,
+	"m_LoadType": 0,
+	"m_Name": "zapsplat_horror_monster_very_aggressive_loud_scary_roar_scream_growl_002_73683",
+	"m_PrefabAsset": { "m_Collection": "cab-0ae65803aba3422a9054d1940ec38bc5", "m_PathID": 0 },
+	"m_PrefabInstance": { "m_Collection": "cab-0ae65803aba3422a9054d1940ec38bc5", "m_PathID": 0 },
+	"m_PreloadAudioData": false,
+	"m_Resource": {
+		"m_Offset": 81936,
+		"m_Size": 61004,
+		"m_Source": "archive:/CAB-0ae65803aba3422a9054d1940ec38bc5/CAB-0ae65803aba3422a9054d1940ec38bc5.resource"
+	},
+	"m_SubsoundIndex": 0
+}

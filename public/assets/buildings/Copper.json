@@ -1,0 +1,213 @@
+{
+  "frames": {
+    "copper_0": {
+      "frame": {
+        "x": 6,
+        "y": 20,
+        "w": 89,
+        "h": 87
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 89,
+        "h": 87
+      },
+      "sourceSize": {
+        "w": 89,
+        "h": 87
+      }
+    },
+    "copper_1": {
+      "frame": {
+        "x": 107,
+        "y": 23,
+        "w": 89,
+        "h": 87
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 89,
+        "h": 87
+      },
+      "sourceSize": {
+        "w": 89,
+        "h": 87
+      }
+    },
+    "copper_2": {
+      "frame": {
+        "x": 6,
+        "y": 119,
+        "w": 89,
+        "h": 87
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 89,
+        "h": 87
+      },
+      "sourceSize": {
+        "w": 89,
+        "h": 87
+      }
+    },
+    "copper_3": {
+      "frame": {
+        "x": 107,
+        "y": 122,
+        "w": 89,
+        "h": 87
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 89,
+        "h": 87
+      },
+      "sourceSize": {
+        "w": 89,
+        "h": 87
+      }
+    },
+    "copper_4": {
+      "frame": {
+        "x": 6,
+        "y": 218,
+        "w": 89,
+        "h": 87
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 89,
+        "h": 87
+      },
+      "sourceSize": {
+        "w": 89,
+        "h": 87
+      }
+    },
+    "copper_5": {
+      "frame": {
+        "x": 107,
+        "y": 221,
+        "w": 89,
+        "h": 87
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 89,
+        "h": 87
+      },
+      "sourceSize": {
+        "w": 89,
+        "h": 87
+      }
+    },
+    "copper_6": {
+      "frame": {
+        "x": 6,
+        "y": 317,
+        "w": 89,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 89,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 89,
+        "h": 88
+      }
+    },
+    "copper_7": {
+      "frame": {
+        "x": 107,
+        "y": 320,
+        "w": 89,
+        "h": 87
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 89,
+        "h": 87
+      },
+      "sourceSize": {
+        "w": 89,
+        "h": 87
+      }
+    },
+    "copper_8": {
+      "frame": {
+        "x": 6,
+        "y": 417,
+        "w": 89,
+        "h": 89
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 89,
+        "h": 89
+      },
+      "sourceSize": {
+        "w": 89,
+        "h": 89
+      }
+    },
+    "copper_9": {
+      "frame": {
+        "x": 107,
+        "y": 419,
+        "w": 89,
+        "h": 87
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 89,
+        "h": 87
+      },
+      "sourceSize": {
+        "w": 89,
+        "h": 87
+      }
+    }
+  },
+  "meta": {
+    "image": "Copper.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 256,
+      "h": 512
+    },
+    "scale": "1"
+  }
+}

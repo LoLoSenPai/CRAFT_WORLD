@@ -1,0 +1,153 @@
+{
+  "frames": {
+    "stone_0": {
+      "frame": {
+        "x": 6,
+        "y": 56,
+        "w": 94,
+        "h": 65
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 94,
+        "h": 65
+      },
+      "sourceSize": {
+        "w": 94,
+        "h": 65
+      }
+    },
+    "stone_1": {
+      "frame": {
+        "x": 6,
+        "y": 133,
+        "w": 94,
+        "h": 65
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 94,
+        "h": 65
+      },
+      "sourceSize": {
+        "w": 94,
+        "h": 65
+      }
+    },
+    "stone_2": {
+      "frame": {
+        "x": 6,
+        "y": 210,
+        "w": 94,
+        "h": 65
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 94,
+        "h": 65
+      },
+      "sourceSize": {
+        "w": 94,
+        "h": 65
+      }
+    },
+    "stone_3": {
+      "frame": {
+        "x": 6,
+        "y": 287,
+        "w": 94,
+        "h": 65
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 94,
+        "h": 65
+      },
+      "sourceSize": {
+        "w": 94,
+        "h": 65
+      }
+    },
+    "stone_4": {
+      "frame": {
+        "x": 6,
+        "y": 364,
+        "w": 94,
+        "h": 65
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 94,
+        "h": 65
+      },
+      "sourceSize": {
+        "w": 94,
+        "h": 65
+      }
+    },
+    "stone_5": {
+      "frame": {
+        "x": 6,
+        "y": 441,
+        "w": 94,
+        "h": 65
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 94,
+        "h": 65
+      },
+      "sourceSize": {
+        "w": 94,
+        "h": 65
+      }
+    },
+    "stone_6": {
+      "frame": {
+        "x": 112,
+        "y": 441,
+        "w": 94,
+        "h": 65
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 94,
+        "h": 65
+      },
+      "sourceSize": {
+        "w": 94,
+        "h": 65
+      }
+    }
+  },
+  "meta": {
+    "image": "Stone.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 256,
+      "h": 512
+    },
+    "scale": "1"
+  }
+}

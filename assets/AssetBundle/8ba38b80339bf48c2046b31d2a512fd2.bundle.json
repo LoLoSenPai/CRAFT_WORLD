@@ -1,0 +1,1678 @@
+{
+	"m_AssetBundleName": "8ba38b80339bf48c2046b31d2a512fd2.bundle",
+	"m_Container": {
+		"Assets/Scenes/Game/Craft/ImagesNoAtlas/RoundSquare.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -2717148780198034661 },
+			"m_PreloadIndex": 18880,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Craft/ImagesNoAtlas/RoundSquare.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 2370691236749509403 },
+			"m_PreloadIndex": 18880,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/Animations/Flash.anim": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 1339060669403407295 },
+			"m_PreloadIndex": 34617,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/Animations/ImageLoading.anim": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -3527044912209684593 },
+			"m_PreloadIndex": 15735,
+			"m_PreloadSize": 1
+		},
+		"Assets/Scenes/Game/Global/Animations/ModalOpen.anim": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 8885998703300689347 },
+			"m_PreloadIndex": 27798,
+			"m_PreloadSize": 1
+		},
+		"Assets/Scenes/Game/Global/Animations/RoarTrigger.anim": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 8636425142695729665 },
+			"m_PreloadIndex": 38818,
+			"m_PreloadSize": 1
+		},
+		"Assets/Scenes/Game/Global/PixelArt/1px.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -6304004460323485803 },
+			"m_PreloadIndex": 19932,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ADLlogo.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 2521796308691446989 },
+			"m_PreloadIndex": 39356,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/BlueprintBackground.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 5111105952605043150 },
+			"m_PreloadIndex": 17305,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/BlueprintFrame.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -8053095319577321200 },
+			"m_PreloadIndex": 16782,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Bubbles.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 6746374766569547787 },
+			"m_PreloadIndex": 28853,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Bubbles.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 6746374766569547787 },
+			"m_PreloadIndex": 28853,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Bubbles.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 3432326130252408843 },
+			"m_PreloadIndex": 28853,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Bubbles.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 4948745943675332619 },
+			"m_PreloadIndex": 28853,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Bubbles.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -3187007376339408885 },
+			"m_PreloadIndex": 28853,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Bubbles.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -3798848168555681781 },
+			"m_PreloadIndex": 28853,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Bubbles.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -1150484562258794485 },
+			"m_PreloadIndex": 28853,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Bubbles.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -8236580383529080821 },
+			"m_PreloadIndex": 28853,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Bubbles.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 5378416881905723403 },
+			"m_PreloadIndex": 28853,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Bubbles.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 4963897857272473611 },
+			"m_PreloadIndex": 28853,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Bubbles.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -1530466880222762997 },
+			"m_PreloadIndex": 28853,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Bubbles.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 5280250024550557707 },
+			"m_PreloadIndex": 28853,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Bubbles.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -7835039810536052725 },
+			"m_PreloadIndex": 28853,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Bubbles.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 8645295472668796939 },
+			"m_PreloadIndex": 28853,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Bubbles.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 4679229044584114187 },
+			"m_PreloadIndex": 28853,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Bubbles.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 4048962545785989131 },
+			"m_PreloadIndex": 28853,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Bubbles.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -7867721490680813557 },
+			"m_PreloadIndex": 28853,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Bubbles.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -4175233973315082229 },
+			"m_PreloadIndex": 28853,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Bubbles.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -7035090687301621749 },
+			"m_PreloadIndex": 28853,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Bubbles.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -1665960273909618677 },
+			"m_PreloadIndex": 28853,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Bubbles.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -1882460737283987445 },
+			"m_PreloadIndex": 28853,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Bubbles.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -3671156629448988661 },
+			"m_PreloadIndex": 28853,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Bubbles.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 1564467175575676939 },
+			"m_PreloadIndex": 28853,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Bubbles.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -2844609101906745333 },
+			"m_PreloadIndex": 28853,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Bubbles.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -6390235623828330485 },
+			"m_PreloadIndex": 28853,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/CraftWall.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -8721117382264128865 },
+			"m_PreloadIndex": 7350,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/DynoFireAnim.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 6086047539422455151 },
+			"m_PreloadIndex": 25176,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/DynoFireAnim.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 6086047539422455151 },
+			"m_PreloadIndex": 25176,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/DynoFireAnim.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 2202911769021212015 },
+			"m_PreloadIndex": 25176,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/DynoFireAnim.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -8347804166875159185 },
+			"m_PreloadIndex": 25176,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/DynoFireAnim.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 6388681812424090991 },
+			"m_PreloadIndex": 25176,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/DynoFireAnim.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 4104898120583832943 },
+			"m_PreloadIndex": 25176,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/DynoFireAnim.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -7462622435265845905 },
+			"m_PreloadIndex": 25176,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/DynoFireAnim.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 8586394768079349103 },
+			"m_PreloadIndex": 25176,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/DynoFireAnim.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 3381275645429179759 },
+			"m_PreloadIndex": 25176,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/DynoFireAnim.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 8348570986846512495 },
+			"m_PreloadIndex": 25176,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/DynoFireAnim.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 3537082103157384559 },
+			"m_PreloadIndex": 25176,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/DynoFireAnim.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -1900135013139520145 },
+			"m_PreloadIndex": 25176,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/DynoFireAnim.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 3704079379426272623 },
+			"m_PreloadIndex": 25176,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/DynoFireAnim.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -1520501616130300561 },
+			"m_PreloadIndex": 25176,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/DynoFireAnim.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -6173090414391630481 },
+			"m_PreloadIndex": 25176,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/DynoFireAnim.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 7071544854338102639 },
+			"m_PreloadIndex": 25176,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/DynoheadCrush.aseprite": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -7534754060855666940 },
+			"m_PreloadIndex": 39881,
+			"m_PreloadSize": 11
+		},
+		"Assets/Scenes/Game/Global/PixelArt/DynoheadCrush.aseprite": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -2584995309603514620 },
+			"m_PreloadIndex": 39881,
+			"m_PreloadSize": 11
+		},
+		"Assets/Scenes/Game/Global/PixelArt/DynoheadCrush.aseprite": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -819607596310980860 },
+			"m_PreloadIndex": 39881,
+			"m_PreloadSize": 11
+		},
+		"Assets/Scenes/Game/Global/PixelArt/DynoheadCrush.aseprite": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 3666475958582318852 },
+			"m_PreloadIndex": 39881,
+			"m_PreloadSize": 11
+		},
+		"Assets/Scenes/Game/Global/PixelArt/DynoheadCrush.aseprite": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 1732579377364866820 },
+			"m_PreloadIndex": 39881,
+			"m_PreloadSize": 11
+		},
+		"Assets/Scenes/Game/Global/PixelArt/DynoheadCrush.aseprite": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -5086496751556421884 },
+			"m_PreloadIndex": 39881,
+			"m_PreloadSize": 11
+		},
+		"Assets/Scenes/Game/Global/PixelArt/DynoheadCrush.aseprite": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 7443929450073102084 },
+			"m_PreloadIndex": 39881,
+			"m_PreloadSize": 11
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Emc3.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -7830727754854642301 },
+			"m_PreloadIndex": 17832,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/LFG.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -4296064355509212245 },
+			"m_PreloadIndex": 12595,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Loading.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -3301950459643997009 },
+			"m_PreloadIndex": 36191,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Loading.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -3301950459643997009 },
+			"m_PreloadIndex": 36191,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Loading.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -224011667948415825 },
+			"m_PreloadIndex": 36191,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Loading.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 5999642982235329711 },
+			"m_PreloadIndex": 36191,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Loading.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 557913619652564143 },
+			"m_PreloadIndex": 36191,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Loading.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -6705985674533186385 },
+			"m_PreloadIndex": 36191,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Loading.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -1286245778363362129 },
+			"m_PreloadIndex": 36191,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Loading.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -253194873268972369 },
+			"m_PreloadIndex": 36191,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Loading.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -4423075741765118801 },
+			"m_PreloadIndex": 36191,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Loading.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 5908718662801314991 },
+			"m_PreloadIndex": 36191,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Loading.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -2318612338174569297 },
+			"m_PreloadIndex": 36191,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Loading.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 2064948763758318767 },
+			"m_PreloadIndex": 36191,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Loading.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -467995907007818577 },
+			"m_PreloadIndex": 36191,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Loading.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -3929329492980902737 },
+			"m_PreloadIndex": 36191,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Loading.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -7907803192145587025 },
+			"m_PreloadIndex": 36191,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Loading.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -2878479541730257745 },
+			"m_PreloadIndex": 36191,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Loading.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -5020292112175704913 },
+			"m_PreloadIndex": 36191,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Loading.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 3061606770245129391 },
+			"m_PreloadIndex": 36191,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Loading.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 1882642428865107119 },
+			"m_PreloadIndex": 36191,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Pointer.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 1402505402952912720 },
+			"m_PreloadIndex": 2104,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Proficiency_Icon.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 1490250258533740611 },
+			"m_PreloadIndex": 1056,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Rawr.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 2581613149164870346 },
+			"m_PreloadIndex": 16259,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -8908379379653415248 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -8908379379653415248 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 70564579632934576 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -2792333432573464912 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -4626853572245000528 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -926994508321853776 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -484497557856194896 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -5308494138106122576 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 4437708223891697328 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 2952209003685605040 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -8044795366997823824 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -7113287637545849168 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -9008975278994100560 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 1432877867506986672 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 6366539327575027376 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -1580251984296415568 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 2693204634693463728 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 728127453525700272 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 8376912539179347632 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 8952691799473188528 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 6925361636763823792 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 5390290609767247536 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -1723892201293025616 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 2614812766415023792 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -3820545590447378768 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 4619366542066511536 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 755062478932340400 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -2267513118846619984 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -315364135183389008 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -5326670269895479632 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -8867552270314508624 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -4940408248285598032 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 4654956728080068272 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -185783303654347088 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -3727791234768507216 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 6296704741076627120 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 2865001879949340336 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 3797355366774533808 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 7571234224041488048 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -5672476813547344208 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -4922440302432424272 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -7836163460334227792 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 5328317405965053616 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 215323334963162800 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 8478132991324712624 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 515514799636672176 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 8170967321109196464 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 4371922084405964464 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 1364253660489576112 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 2041399765780721328 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -8305974572930568528 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -6623576211903287632 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -1988966947438006608 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -3615564498641490256 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -8146095313569976656 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 5989046484963225264 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -8508482444019372368 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -7356713287550898512 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 7698460444331273904 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 1119871052791082672 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -7925614268401193296 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 8303994797087256240 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 9030114814712671920 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 5042100868681690800 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -4603291965066973520 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 754652544917106352 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -4032748219811696976 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -2487874889093091664 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 8820221146892594864 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 4810766374066319024 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -4335896783915651408 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 1197299204586270384 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 1326926041038384816 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 2533578871852625584 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -2902504188342178128 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 7841074659947507376 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -8669396517196927312 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 5835046845632212656 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -9130116904830112080 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -1362510890807333200 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -3997284041770930512 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 6804420836922027696 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 9012969672527769264 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -4450801977161355600 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 6154939336941366960 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -5608264504640999760 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -2924724736441586000 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ResourceSymbols/Resources.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -6867132481808503120 },
+			"m_PreloadIndex": 38295,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Rocket.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -2299281846771799993 },
+			"m_PreloadIndex": 34094,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Scratch.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 1624687615787669707 },
+			"m_PreloadIndex": 13118,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/ToDaMoon.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -656225567307212298 },
+			"m_PreloadIndex": 5253,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Wagmi.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 4264746007823153867 },
+			"m_PreloadIndex": 35668,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/Workshop_Icon.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 3279674362219005524 },
+			"m_PreloadIndex": 42514,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/battery_animation.aseprite": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -1942832156784435177 },
+			"m_PreloadIndex": 43560,
+			"m_PreloadSize": 13
+		},
+		"Assets/Scenes/Game/Global/PixelArt/battery_animation.aseprite": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -4201036756788223977 },
+			"m_PreloadIndex": 43560,
+			"m_PreloadSize": 13
+		},
+		"Assets/Scenes/Game/Global/PixelArt/battery_animation.aseprite": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 7856780974395449367 },
+			"m_PreloadIndex": 43560,
+			"m_PreloadSize": 13
+		},
+		"Assets/Scenes/Game/Global/PixelArt/battery_animation.aseprite": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 7968936028330549271 },
+			"m_PreloadIndex": 43560,
+			"m_PreloadSize": 13
+		},
+		"Assets/Scenes/Game/Global/PixelArt/battery_animation.aseprite": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -1008282232633597929 },
+			"m_PreloadIndex": 43560,
+			"m_PreloadSize": 13
+		},
+		"Assets/Scenes/Game/Global/PixelArt/battery_animation.aseprite": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -164817230866587625 },
+			"m_PreloadIndex": 43560,
+			"m_PreloadSize": 13
+		},
+		"Assets/Scenes/Game/Global/PixelArt/battery_animation.aseprite": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -5809698626384338921 },
+			"m_PreloadIndex": 43560,
+			"m_PreloadSize": 13
+		},
+		"Assets/Scenes/Game/Global/PixelArt/battery_animation.aseprite": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 3424795177738919959 },
+			"m_PreloadIndex": 43560,
+			"m_PreloadSize": 13
+		},
+		"Assets/Scenes/Game/Global/PixelArt/battery_animation.aseprite": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 912700753910128663 },
+			"m_PreloadIndex": 43560,
+			"m_PreloadSize": 13
+		},
+		"Assets/Scenes/Game/Global/PixelArt/battery_animation.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 203175876830032614 },
+			"m_PreloadIndex": 3155,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/battery_animation.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 203175876830032614 },
+			"m_PreloadIndex": 3155,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/battery_animation.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -8578044296863878426 },
+			"m_PreloadIndex": 3155,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/battery_animation.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -1797355694226083098 },
+			"m_PreloadIndex": 3155,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/battery_animation.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 7482157097444897510 },
+			"m_PreloadIndex": 3155,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/battery_animation.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -3194092090043206938 },
+			"m_PreloadIndex": 3155,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/battery_animation.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -2187119153468476698 },
+			"m_PreloadIndex": 3155,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/battery_empty1.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -7647329069667222790 },
+			"m_PreloadIndex": 11547,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/battery_empty2.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 4523192522264550318 },
+			"m_PreloadIndex": 43037,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/battery_full1.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 7652242524773770766 },
+			"m_PreloadIndex": 37245,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/battery_full2.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -152780630164964200 },
+			"m_PreloadIndex": 22553,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/battery_half1.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -1737857281309384647 },
+			"m_PreloadIndex": 29900,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/battery_half2.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -5586925826500206811 },
+			"m_PreloadIndex": 8920,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/blueprint.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 3428568918811107833 },
+			"m_PreloadIndex": 28323,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/build.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -5285219610684815641 },
+			"m_PreloadIndex": 10497,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/capacity.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 8582088618264360027 },
+			"m_PreloadIndex": 32523,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/craft.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 6239062292590992577 },
+			"m_PreloadIndex": 531,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/crown.aseprite": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 716899949772188120 },
+			"m_PreloadIndex": 525,
+			"m_PreloadSize": 6
+		},
+		"Assets/Scenes/Game/Global/PixelArt/crown.aseprite": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 5136505078254447064 },
+			"m_PreloadIndex": 525,
+			"m_PreloadSize": 6
+		},
+		"Assets/Scenes/Game/Global/PixelArt/crown.aseprite": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 3449044991239301592 },
+			"m_PreloadIndex": 525,
+			"m_PreloadSize": 6
+		},
+		"Assets/Scenes/Game/Global/PixelArt/duration.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 1850468646446944616 },
+			"m_PreloadIndex": 20982,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/edit.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 7183279116047680364 },
+			"m_PreloadIndex": 18355,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/exchange.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -4210733110519143169 },
+			"m_PreloadIndex": 12070,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/hammer.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -2621306270272708213 },
+			"m_PreloadIndex": 7873,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/input.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 3210779226397011442 },
+			"m_PreloadIndex": 18884,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/lock.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 5976358003376656275 },
+			"m_PreloadIndex": 40943,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/lock_bw.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -7443400653362624734 },
+			"m_PreloadIndex": 1581,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/masterpiece.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 4511470185745906987 },
+			"m_PreloadIndex": 4203,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/output.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 4031788401815386926 },
+			"m_PreloadIndex": 15212,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/playerbase.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 6598663877396702770 },
+			"m_PreloadIndex": 41991,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/settings.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -806068487414392093 },
+			"m_PreloadIndex": 24126,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/shop.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -276421634631170092 },
+			"m_PreloadIndex": 19407,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/sound_off.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 45721370335293169 },
+			"m_PreloadIndex": 33571,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/sound_on.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -732542090957111127 },
+			"m_PreloadIndex": 35145,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/speed.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 2238933072197193844 },
+			"m_PreloadIndex": 21507,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/time.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 1559621208934280847 },
+			"m_PreloadIndex": 9971,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/transfer.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -4256527035801733030 },
+			"m_PreloadIndex": 23603,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/vault.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 8969569258318944651 },
+			"m_PreloadIndex": 11020,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/PixelArt/yield.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 6892184453116618772 },
+			"m_PreloadIndex": 41466,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/$bugs.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -3911995425617405501 },
+			"m_PreloadIndex": 13641,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/acid.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -4871592434361291210 },
+			"m_PreloadIndex": 2,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/algae.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 3604997048344270810 },
+			"m_PreloadIndex": 29376,
+			"m_PreloadSize": 524
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/algae.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 5549203531797714906 },
+			"m_PreloadIndex": 29376,
+			"m_PreloadSize": 524
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/banana.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 976407885577129792 },
+			"m_PreloadIndex": 26748,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/bugs.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 4200181356280772315 },
+			"m_PreloadIndex": 27799,
+			"m_PreloadSize": 524
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/bugs.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -7580672651741137189 },
+			"m_PreloadIndex": 27799,
+			"m_PreloadSize": 524
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/cement.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 3366007481824829394 },
+			"m_PreloadIndex": 22030,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/ceramics.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 7911449259757320594 },
+			"m_PreloadIndex": 25699,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/clay.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -4953337769439387887 },
+			"m_PreloadIndex": 15736,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/coin.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -8482857698368811521 },
+			"m_PreloadIndex": 3680,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/copper.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -1355962050714672237 },
+			"m_PreloadIndex": 6299,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/dynamite.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -3415136906286999109 },
+			"m_PreloadIndex": 9446,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/earth.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -8316732902111684205 },
+			"m_PreloadIndex": 8396,
+			"m_PreloadSize": 524
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/earth.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -1863026123432896109 },
+			"m_PreloadIndex": 8396,
+			"m_PreloadSize": 524
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/energy.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -5470145748885259366 },
+			"m_PreloadIndex": 20455,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/fiberglass.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 4807025690236977688 },
+			"m_PreloadIndex": 34619,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/fire.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -3024217023933163810 },
+			"m_PreloadIndex": 2627,
+			"m_PreloadSize": 524
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/fire.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 2553395897954490078 },
+			"m_PreloadIndex": 2627,
+			"m_PreloadSize": 524
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/fuel.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -8829434569520767657 },
+			"m_PreloadIndex": 14166,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/gas.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 8791535971652047995 },
+			"m_PreloadIndex": 43573,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/glass.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 7420793538291957592 },
+			"m_PreloadIndex": 33048,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/heat.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 870078770365548285 },
+			"m_PreloadIndex": 39892,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/honey.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -7769256589321341604 },
+			"m_PreloadIndex": 37772,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/hydrogen.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 1872927765923222683 },
+			"m_PreloadIndex": 38819,
+			"m_PreloadSize": 524
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/hydrogen.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -8180075803876731749 },
+			"m_PreloadIndex": 38819,
+			"m_PreloadSize": 524
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/lava.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 2710478340668965911 },
+			"m_PreloadIndex": 23078,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/lotus.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 7402561592729326194 },
+			"m_PreloadIndex": 31994,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/mud.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -1572426862257628465 },
+			"m_PreloadIndex": 27275,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/obsidian.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -7742362450435804958 },
+			"m_PreloadIndex": 5776,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/oil.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 4757453893588185559 },
+			"m_PreloadIndex": 30423,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/oxygen.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 9049325634793227091 },
+			"m_PreloadIndex": 44096,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/plastics.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 1839054994251691930 },
+			"m_PreloadIndex": 26225,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/sand.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -3958946228593011242 },
+			"m_PreloadIndex": 36714,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/screws.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 6081301839750558610 },
+			"m_PreloadIndex": 31471,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/seawater.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -7349708209623780398 },
+			"m_PreloadIndex": 14689,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/steam.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 678081892839245321 },
+			"m_PreloadIndex": 40415,
+			"m_PreloadSize": 524
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/steam.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 4555317416818361865 },
+			"m_PreloadIndex": 40415,
+			"m_PreloadSize": 524
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/steel.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 4067060506034068394 },
+			"m_PreloadIndex": 30946,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/stone.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -7365057933320623254 },
+			"m_PreloadIndex": 24653,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/sulfur.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 1735387423968396434 },
+			"m_PreloadIndex": 4730,
+			"m_PreloadSize": 523
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/water.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -5979906291006733166 },
+			"m_PreloadIndex": 6824,
+			"m_PreloadSize": 524
+		},
+		"Assets/Scenes/Game/Global/ResourceSymbols/water.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -8069731675218148206 },
+			"m_PreloadIndex": 6824,
+			"m_PreloadSize": 524
+		},
+		"Assets/Scenes/Game/Global/UiElements/Arrow.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 1129819248266665004 },
+			"m_PreloadIndex": 7348,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/ArrowDotted.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 7455624680866837240 },
+			"m_PreloadIndex": 17828,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/ArrowLine.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 533122157481731403 },
+			"m_PreloadIndex": 19930,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/ArrowTip.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -5636190724930857707 },
+			"m_PreloadIndex": 37770,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/Avatar.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 1716452514495420776 },
+			"m_PreloadIndex": 27271,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/Banderole.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -2919351585843252870 },
+			"m_PreloadIndex": 23601,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/Circle.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 6444828634141133653 },
+			"m_PreloadIndex": 28846,
+			"m_PreloadSize": 3
+		},
+		"Assets/Scenes/Game/Global/UiElements/Circle.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 1022162651547536213 },
+			"m_PreloadIndex": 28846,
+			"m_PreloadSize": 3
+		},
+		"Assets/Scenes/Game/Global/UiElements/CircleGold.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -2750080600822880224 },
+			"m_PreloadIndex": 24651,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/CircleOutline.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 962019467563352719 },
+			"m_PreloadIndex": 39353,
+			"m_PreloadSize": 3
+		},
+		"Assets/Scenes/Game/Global/UiElements/CircleOutline.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 599496302395966095 },
+			"m_PreloadIndex": 39353,
+			"m_PreloadSize": 3
+		},
+		"Assets/Scenes/Game/Global/UiElements/Close.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -2864535436246196579 },
+			"m_PreloadIndex": 18882,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/CoverCloud.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -8616369352692263736 },
+			"m_PreloadIndex": 37241,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/Discord_Logo.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 1582280064582282735 },
+			"m_PreloadIndex": 14164,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/DotPattern.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 5956276926871243665 },
+			"m_PreloadIndex": 39349,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/DropShadow.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 4312016279439051194 },
+			"m_PreloadIndex": 6822,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/Email_Logo.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -5591923941018508335 },
+			"m_PreloadIndex": 4728,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/GoldenGradientHorizontal.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -1746594949031983248 },
+			"m_PreloadIndex": 4726,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/GoldenGradientVertical.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -8290340602855365177 },
+			"m_PreloadIndex": 37239,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/GoldenOutline.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -8671444875796978299 },
+			"m_PreloadIndex": 3151,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/Google.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -4503519231155496851 },
+			"m_PreloadIndex": 37768,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/Gradient.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -754857462707237216 },
+			"m_PreloadIndex": 32519,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/GradientWhite.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 2285803094355430353 },
+			"m_PreloadIndex": 32517,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/Konfetti.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 1926122613582804551 },
+			"m_PreloadIndex": 9443,
+			"m_PreloadSize": 3
+		},
+		"Assets/Scenes/Game/Global/UiElements/Konfetti.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -374855890790762937 },
+			"m_PreloadIndex": 9443,
+			"m_PreloadSize": 3
+		},
+		"Assets/Scenes/Game/Global/UiElements/Logo_Apple.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -6990427201988588860 },
+			"m_PreloadIndex": 20980,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/Logo_Facebook.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -3497042640802629290 },
+			"m_PreloadIndex": 40941,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/Logo_Google.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -1817735590586245050 },
+			"m_PreloadIndex": 3153,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/Logo_SmartWallet.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -4325405854501870818 },
+			"m_PreloadIndex": 28851,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/Mask.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -6711760270468392118 },
+			"m_PreloadIndex": 41989,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/MilestoneNext.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -6099590703319686610 },
+			"m_PreloadIndex": 1579,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/MilestonenDone.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -8680785187640703139 },
+			"m_PreloadIndex": 9969,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/PanelBackground.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -871890806364793706 },
+			"m_PreloadIndex": 39879,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/PanelBackgroundGreen.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 367100791881756167 },
+			"m_PreloadIndex": 39343,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/PanelBackgroundTab.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 1131282826090672334 },
+			"m_PreloadIndex": 11543,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/PanelBackgroundWhite.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 8158558997941874157 },
+			"m_PreloadIndex": 18878,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/PanelOutline.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 8631967553923300094 },
+			"m_PreloadIndex": 39345,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/Pfp.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 2271651545491393452 },
+			"m_PreloadIndex": 28849,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/PlusGradientActive.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 7215530556923031815 },
+			"m_PreloadIndex": 37237,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/PlusGradientInactive.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -7869536192446725506 },
+			"m_PreloadIndex": 39347,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/PolygonIcon.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -6807386890465533803 },
+			"m_PreloadIndex": 32521,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/RedstoneIcon.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 5516577317367218087 },
+			"m_PreloadIndex": 12593,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/Refresh.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -4730026917385727169 },
+			"m_PreloadIndex": 21505,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/RoundSquareBottom.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 3605734534861036076 },
+			"m_PreloadIndex": 11545,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/StarPink.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 8438157000706108938 },
+			"m_PreloadIndex": 17830,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/StarYellow.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 8149617008676933989 },
+			"m_PreloadIndex": 39351,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/ToggleArrow.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -2979022410345980105 },
+			"m_PreloadIndex": 27273,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/TopGlow.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -26128553819315236 },
+			"m_PreloadIndex": 33046,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/TopGlowWhite.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 2679906204945248869 },
+			"m_PreloadIndex": 3678,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/Triangle.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -8220480618577986681 },
+			"m_PreloadIndex": 35142,
+			"m_PreloadSize": 3
+		},
+		"Assets/Scenes/Game/Global/UiElements/Triangle.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 4253641548757859207 },
+			"m_PreloadIndex": 35142,
+			"m_PreloadSize": 3
+		},
+		"Assets/Scenes/Game/Global/UiElements/UpgradeArrow.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 5182648566255130749 },
+			"m_PreloadIndex": 26222,
+			"m_PreloadSize": 3
+		},
+		"Assets/Scenes/Game/Global/UiElements/UpgradeArrow.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -5758221203191818115 },
+			"m_PreloadIndex": 26222,
+			"m_PreloadSize": 3
+		},
+		"Assets/Scenes/Game/Global/UiElements/WiFiLostExclamation.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 5253022156493470127 },
+			"m_PreloadIndex": 40939,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/WiFiLostIcon.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -3962601541448620508 },
+			"m_PreloadIndex": 0,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/check.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 7956586698508100862 },
+			"m_PreloadIndex": 1054,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/checkOutline.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -2447215861731413389 },
+			"m_PreloadIndex": 20978,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/checkOutlineWhite.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 5839040588626900891 },
+			"m_PreloadIndex": 37243,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/cloud.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -5750222797654477963 },
+			"m_PreloadIndex": 10494,
+			"m_PreloadSize": 3
+		},
+		"Assets/Scenes/Game/Global/UiElements/cloud.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -5573289482499804299 },
+			"m_PreloadIndex": 10494,
+			"m_PreloadSize": 3
+		},
+		"Assets/Scenes/Game/Global/UiElements/loading.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -7335125313899677379 },
+			"m_PreloadIndex": 23076,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/sparkle.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 3226059077969461120 },
+			"m_PreloadIndex": 31469,
+			"m_PreloadSize": 2
+		},
+		"Assets/Scenes/Game/Global/UiElements/triangleRounded.png": {
+			"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": -8712976099817773914 },
+			"m_PreloadIndex": 24649,
+			"m_PreloadSize": 2
+		}
+	},
+	"m_CorrespondingSourceObject": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 0 },
+	"m_Dependencies": [
+		"cab-0ae65803aba3422a9054d1940ec38bc5",
+		"cab-5f3b7a2be85de27b9521a0ff0956b4a6",
+		"cab-76e17533b0e6e7b36ed3db3344600425",
+		"cab-84a7b3a974f576d922130c87267a0e2d",
+		"cab-f9c7c37314a92a228c02a487d7a33491"
+	],
+	"m_ExplicitDataLayout": 1,
+	"m_HideFlags": 0,
+	"m_IsStreamedSceneAssetBundle": false,
+	"m_MainAsset": {
+		"m_Asset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 0 },
+		"m_PreloadIndex": 0,
+		"m_PreloadSize": 0
+	},
+	"m_Name": "8ba38b80339bf48c2046b31d2a512fd2.bundle",
+	"m_PathFlags": 0,
+	"m_PrefabAsset": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 0 },
+	"m_PrefabInstance": { "m_Collection": "cab-3dda9c92a340d0952e87681dd25c8d58", "m_PathID": 0 },
+	"m_PreloadTable": [],
+	"m_RuntimeCompatibility": 1,
+	"m_SceneHashes": {}
+}
